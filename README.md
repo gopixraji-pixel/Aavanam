@@ -11,6 +11,19 @@ Aavanam grew out of everyday work at a Common Service Centre and print shop in T
 **Build 246 · Closed beta candidate**  
 This repository contains project documentation. Source code and installation files are not published here. No open-source licence has been selected.
 
+## Request access
+
+[**Request a beta build**](https://github.com/gopixraji-pixel/Aavanam/issues/new?template=request-build.yml) · [**Request the source code**](https://github.com/gopixraji-pixel/Aavanam/issues/new?template=request-source.yml)
+
+Sign in to GitHub, choose a request form, and submit it. The maintainer reviews requests individually. Build access and source access are separate. Submitting a request does not grant access.
+
+**Requests are public.** Your GitHub username and issue text will be visible to everyone. Keep personal details, email addresses, customer documents and private links out of the issue. Approved files are shared privately.
+
+**அணுகல் கோரிக்கை**  
+[சோதனைப் பதிப்பைக் கோர](https://github.com/gopixraji-pixel/Aavanam/issues/new?template=request-build.yml) · [மூல நிரலைக் கோர](https://github.com/gopixraji-pixel/Aavanam/issues/new?template=request-source.yml)
+
+உங்கள் கோரிக்கையும் GitHub பயனர் பெயரும் அனைவருக்கும் தெரியும். தனிப்பட்ட விவரங்களையோ வாடிக்கையாளர் ஆவணங்களையோ பதிவிட வேண்டாம். ஒப்புதல் கிடைத்த பிறகே கோப்புகளைப் பெற முடியும்.
+
 ## Pick a task
 
 | What you need | Where to start |

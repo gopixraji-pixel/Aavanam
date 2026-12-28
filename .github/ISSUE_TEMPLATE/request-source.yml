@@ -1,0 +1,29 @@
+name: Request source access
+description: Ask the maintainer for access to the Aavanam source code.
+title: "[Source access] Aavanam"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Source access is reviewed separately from beta testing. Request a beta build if you only want to run Aavanam.
+        This issue is public. Your GitHub username is enough. Leave out personal details, email addresses and attachments.
+        இந்தக் கோரிக்கை பொதுவானது. தனிப்பட்ட விவரங்களைப் பதிவிட வேண்டாம்.
+  - type: dropdown
+    id: purpose
+    attributes:
+      label: What would you like to do with the source?
+      options:
+        - Review the implementation
+        - Investigate a bug
+        - Propose a contribution
+        - Evaluate the project
+        - Other
+    validations:
+      required: true
+  - type: checkboxes
+    id: review
+    attributes:
+      label: Access request
+      options:
+        - label: I understand that source access requires approval and does not grant permission to redistribute the code.
+          required: true

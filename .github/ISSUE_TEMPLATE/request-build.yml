@@ -1,0 +1,29 @@
+name: Request a beta build
+description: Ask for an Android, Windows or standalone browser edition of Aavanam.
+title: "[Beta access] Aavanam"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The maintainer will review this request. Your GitHub username is enough to identify you.
+        This issue is public. Leave out names, contact details, private links and customer files.
+        இந்தக் கோரிக்கை பொதுவானது. தனிப்பட்ட விவரங்களைப் பதிவிட வேண்டாம்.
+  - type: dropdown
+    id: edition
+    attributes:
+      label: Which edition would you like to try?
+      description: Select one or more editions.
+      multiple: true
+      options:
+        - Android APK
+        - Windows x64
+        - Standalone HTML
+    validations:
+      required: true
+  - type: checkboxes
+    id: review
+    attributes:
+      label: Access request
+      options:
+        - label: I understand this is a public request for a beta build and requires approval.
+          required: true
